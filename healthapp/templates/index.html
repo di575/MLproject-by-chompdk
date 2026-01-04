@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Health Prediction System</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding: 50px; background-color: #f4f4f9; }
+        .container { max-width: 800px; margin: auto; }
+        .card { background: white; padding: 20px; margin: 10px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); display: inline-block; width: 200px; }
+        a { text-decoration: none; color: #333; font-weight: bold; }
+        h1 { color: #2c3e50; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Health Prediction Master</h1>
+        <p>Select a model to begin prediction:</p>
+        
+        <div class="card">
+            <h3>Diabetes</h3>
+            <p>Predict diabetes risk</p>
+            <a href="/predidiabites"><button>Go to Model</button></a>
+        </div>
+
+        <div class="card">
+            <h3>Cancer</h3>
+            <p>Breast cancer detection</p>
+            <a href="/predicancer"><button>Go to Model</button></a>
+        </div>
+
+        <div class="card">
+            <h3>Insurance</h3>
+            <p>Premium estimation</p>
+            <a href="/predictinsurance"><button>Go to Model</button></a>
+        </div>
+
+        <div class="card">
+            <h3>Heart Disease</h3>
+            <p>Cardiac health check</p>
+            <a href="/predictheart"><button>Go to Model</button></a>
+        </div>
+    </div>
+</body>
+</html>

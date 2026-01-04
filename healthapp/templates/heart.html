@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Heart Disease Prediction</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        form { max-width: 500px; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        h2 { grid-column: span 2; text-align: center; }
+        button { grid-column: span 2; background-color: #dc3545; color: white; padding: 10px; border: none; }
+        input, select { padding: 5px; }
+    </style>
+</head>
+<body>
+    <form action="/predictheart" method="POST">
+        <h2>Heart Disease Predictor</h2>
+        
+        <input type="number" name="age" placeholder="Age" required>
+        
+        <select name="sex" required>
+            <option value="" disabled selected>Select Sex</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+        </select>
+
+        <input type="number" name="cp" placeholder="Chest Pain Type (0-3)" required>
+        <input type="number" name="trestbps" placeholder="Resting Blood Pressure" required>
+        <input type="number" name="chol" placeholder="Cholesterol" required>
+        <input type="number" name="fbs" placeholder="Fasting Blood Sugar > 120 (1=True, 0=False)" required>
+        <input type="number" name="restecg" placeholder="Resting ECG Results (0-2)" required>
+        <input type="number" name="thalach" placeholder="Max Heart Rate" required>
+        <input type="number" name="exang" placeholder="Exercise Induced Angina (1=Yes, 0=No)" required>
+        <input type="number" step="any" name="oldpeak" placeholder="ST Depression" required>
+        <input type="number" name="slope" placeholder="Slope (0-2)" required>
+        <input type="number" name="ca" placeholder="Major Vessels (0-3)" required>
+        <input type="number" name="thal" placeholder="Thal (0-3)" required>
+
+        <button type="submit">Predict</button>
+    </form>
+</body>
+</html>

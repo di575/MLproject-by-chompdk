@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Prediction Result</title>
+    <style>
+        body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+        .result-box { padding: 20px; border: 2px solid #ccc; display: inline-block; border-radius: 10px; }
+        .positive { color: red; }
+        .negative { color: green; }
+    </style>
+</head>
+<body>
+    <div class="result-box">
+        <h2>Prediction Result</h2>
+        <h3 class="{{ 'positive' if result == 'Diabetic' else 'negative' }}">
+            {{ result }}
+        </h3>
+        <a href="/predidiabites">Try Again</a> | <a href="/">Home</a>
+    </div>
+</body>
+</html>

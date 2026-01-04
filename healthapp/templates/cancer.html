@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cancer Prediction</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        form { max-width: 600px; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        h2 { grid-column: span 2; text-align: center; }
+        input { width: 95%; padding: 5px; }
+        button { grid-column: span 2; padding: 10px; background-color: #dc3545; color: white; border: none; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <form action="/predicancer" method="POST">
+        <h2>Breast Cancer Predictor</h2>
+        
+        <!-- Mean Features -->
+        <input type="number" step="any" name="mean radius" placeholder="Mean Radius" required>
+        <input type="number" step="any" name="mean texture" placeholder="Mean Texture" required>
+        <input type="number" step="any" name="mean perimeter" placeholder="Mean Perimeter" required>
+        <input type="number" step="any" name="mean area" placeholder="Mean Area" required>
+        <input type="number" step="any" name="mean smoothness" placeholder="Mean Smoothness" required>
+        <input type="number" step="any" name="mean compactness" placeholder="Mean Compactness" required>
+        <input type="number" step="any" name="mean concavity" placeholder="Mean Concavity" required>
+        <input type="number" step="any" name="mean concave points" placeholder="Mean Concave Points" required>
+        <input type="number" step="any" name="mean symmetry" placeholder="Mean Symmetry" required>
+
+        <!-- Error Features -->
+        <input type="number" step="any" name="radius error" placeholder="Radius Error" required>
+        <input type="number" step="any" name="perimeter error" placeholder="Perimeter Error" required>
+        <input type="number" step="any" name="area error" placeholder="Area Error" required>
+        <input type="number" step="any" name="compactness error" placeholder="Compactness Error" required>
+        <input type="number" step="any" name="concavity error" placeholder="Concavity Error" required>
+        <input type="number" step="any" name="concave points error" placeholder="Concave Points Error" required>
+        <input type="number" step="any" name="fractal dimension error" placeholder="Fractal Dimension Error" required>
+
+        <!-- Worst Features -->
+        <input type="number" step="any" name="worst radius" placeholder="Worst Radius" required>
+        <input type="number" step="any" name="worst texture" placeholder="Worst Texture" required>
+        <input type="number" step="any" name="worst perimeter" placeholder="Worst Perimeter" required>
+        <input type="number" step="any" name="worst area" placeholder="Worst Area" required>
+        <input type="number" step="any" name="worst smoothness" placeholder="Worst Smoothness" required>
+        <input type="number" step="any" name="worst compactness" placeholder="Worst Compactness" required>
+        <input type="number" step="any" name="worst concavity" placeholder="Worst Concavity" required>
+        <input type="number" step="any" name="worst concave points" placeholder="Worst Concave Points" required>
+        <input type="number" step="any" name="worst symmetry" placeholder="Worst Symmetry" required>
+        <input type="number" step="any" name="worst fractal dimension" placeholder="Worst Fractal Dimension" required>
+
+        <button type="submit">Predict Cancer Risk</button>
+    </form>
+</body>
+</html>
